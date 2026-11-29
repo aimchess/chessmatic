@@ -13,6 +13,7 @@ import AwardSection from "@/components/award"
 import PricingSection from "@/components/corpcourse"
 import ChessPricingSection from "@/components/chess-pricing"
 import AcademyLocations from "@/components/locations"
+import HomeEnquirySection from "@/components/home-enquiry"
 
 export default function HomePage() {
   
@@ -85,9 +86,12 @@ export default function HomePage() {
           <FAQSection />
 
           {/* 7. CTA: The Conversion */}
-          <div className="pb-20">
+          <div className="pb-10">
              <CompactCTA />
           </div>
+
+          {/* 8. CONTACT / ENQUIRY FORM ABOVE FOOTER */}
+          <HomeEnquirySection />
         </main>
       </div>
     </>
