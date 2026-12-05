@@ -32,7 +32,7 @@ export default function PaymentsContent() {
     { label: "1-on-1 Private (4 Lessons) - SGD $480", amount: "480", program: "Private 1-on-1 (4 Lessons)" },
     { label: "1-on-1 Online Private (4 Lessons) - SGD $320", amount: "320", program: "Online 1-on-1 Private (4 Lessons)" },
     { label: "Small Group Cohort (4 Lessons) - SGD $250", amount: "250", program: "Small Group 2-4 Pax (4 Lessons)" },
-    { label: "Diagnostic Assessment (1-on-1) - SGD $100", amount: "100", program: "1-on-1 Assessment" },
+    { label: "Diagnostic Assessment / Trial (1-on-1) - SGD $50", amount: "50", program: "1-on-1 Assessment / Trial" },
     { label: "Saturday Night Tournament - SGD $30", amount: "30", program: "Saturday Night Rapid Arena" },
     { label: "Custom Amount", amount: "", program: "Custom Tuition Amount" },
   ]

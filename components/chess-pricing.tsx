@@ -32,8 +32,8 @@ export default function ChessPricingSection() {
       badge: "Diagnostic",
       badgeColor: "bg-sky-50 text-sky-700 border-sky-200",
       icon: <HelpCircle className="w-5 h-5 text-sky-500" />,
-      ratePerLesson: isOnline ? 80 : 100,
-      totalPackagePrice: isOnline ? 80 : 100,
+      ratePerLesson: 50,
+      totalPackagePrice: 50,
       periodLabel: "Single Evaluation",
       rateUnit: "/ evaluation",
       packageNote: "60-min skill evaluation",
@@ -44,7 +44,7 @@ export default function ChessPricingSection() {
         "Tactical & opening strengths audit",
         "Custom roadmap & syllabus advice"
       ],
-      whatsappMsg: `Hi Chessmatic! I'd like to book an Assessment (1-on-1) ${isOnline ? "Online ($80)" : "In-Person ($100)"}. Please share available evaluation slots.`
+      whatsappMsg: `Hi Chessmatic! I'd like to book a Trial / Assessment (1-on-1) ${isOnline ? "Online ($50)" : "In-Person ($50)"}. Please share available evaluation slots.`
     },
     {
       id: "private-titled",
@@ -336,8 +336,8 @@ export default function ChessPricingSection() {
                         <strong className="text-[#1a365d]">1-on-1 Assessment</strong>
                         <p className="text-[10px] text-slate-400">60-min diagnostic test</p>
                       </td>
-                      <td className="py-3 px-4 bg-sky-50/40 font-black text-[#1a365d]">$100 (Single Evaluation)</td>
-                      <td className="py-3 px-4 bg-emerald-50/40 font-black text-emerald-800">$80 (Single Evaluation)</td>
+                      <td className="py-3 px-4 bg-sky-50/40 font-black text-[#1a365d]">$50 (Single Evaluation)</td>
+                      <td className="py-3 px-4 bg-emerald-50/40 font-black text-emerald-800">$50 (Single Evaluation)</td>
                       <td className="py-3 px-4 text-right">
                         <Button asChild size="sm" className="bg-[#25D366] hover:bg-[#20ba59] text-white rounded-xl text-[10px] font-black py-1 px-3">
                           <a href={getWhatsAppUrl("Hi Chessmatic! I'd like to book an Assessment.")} target="_blank" rel="noopener noreferrer">Book</a>
